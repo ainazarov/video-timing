@@ -1,0 +1,6 @@
+av>=16,<20
+matplotlib>=3.8,<4
+numpy>=1.26,<3
+opencv-python-headless>=4.9,<5
+pillow>=10
+torch>=2.5,<3

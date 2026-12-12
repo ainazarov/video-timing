@@ -1,0 +1,20 @@
+[
+  {
+    "source": "results/demo_cfr.mp4",
+    "first_pts_s": 0.0,
+    "duration_s": 4.0,
+    "median_gap_s": 0.033333333333333326,
+    "gaps": [],
+    "clips": 2,
+    "discarded_s": 0.0
+  },
+  {
+    "source": "demo_run/demo_vfr.mp4",
+    "first_pts_s": 0.0330078125,
+    "duration_s": 3.933333333333333,
+    "median_gap_s": 0.033333333333333326,
+    "gaps": [],
+    "clips": 1,
+    "discarded_s": 1.9333333333333331
+  }
+]

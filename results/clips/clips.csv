@@ -1,0 +1,4 @@
+source,clip,start_s,end_s,frames
+results/demo_cfr.mp4,demo_cfr_clip_000,0,2,60
+results/demo_cfr.mp4,demo_cfr_clip_001,2,4,60
+demo_run/demo_vfr.mp4,demo_vfr_clip_000,0,2,60

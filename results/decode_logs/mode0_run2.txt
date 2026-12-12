@@ -1,0 +1,52 @@
+ffmpeg -y -hide_banner -nostdin -i results/benchmark_1080p.mp4 -frames:v 1 -f null -
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'results/benchmark_1080p.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf63.21.102
+  Duration: 00:00:08.00, start: 0.000000, bitrate: 10031 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080 [SAR 1:1 DAR 16:9], 10028 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+      encoder         : Lavc63.30.100 libx264
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> wrapped_avframe (native))
+Output #0, null, to 'pipe:':
+  Metadata:
+    encoder         : Lavf63.21.102
+  Stream #0:0(und): Video: wrapped_avframe, yuv420p(progressive), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 200 kb/s, 30 fps, 30 tbn (default)
+    Metadata:
+      encoder         : Lavc63.30.100 wrapped_avframe
+      handler_name    : VideoHandler
+[out#0/null @ 0x62f32d09ec00] video:0KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=    1 fps=0.0 q=-0.0 Lsize=N/A time=00:00:00.03 bitrate=N/A speed=1.01x elapsed=0:00:00.03    
+
+ffmpeg -y -hide_banner -nostdin -benchmark -stream_loop 11 -i results/benchmark_1080p.mp4 -an -f null -
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'results/benchmark_1080p.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf63.21.102
+  Duration: 00:00:08.00, start: 0.000000, bitrate: 10031 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080 [SAR 1:1 DAR 16:9], 10028 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+      encoder         : Lavc63.30.100 libx264
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> wrapped_avframe (native))
+Output #0, null, to 'pipe:':
+  Metadata:
+    encoder         : Lavf63.21.102
+  Stream #0:0(und): Video: wrapped_avframe, yuv420p(progressive), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 200 kb/s, 30 fps, 30 tbn (default)
+    Metadata:
+      encoder         : Lavc63.30.100 wrapped_avframe
+      handler_name    : VideoHandler
+frame=  837 fps=0.0 q=-0.0 size=N/A time=00:00:27.93 bitrate=N/A speed=55.9x elapsed=0:00:00.50    
+frame= 1825 fps=1825 q=-0.0 size=N/A time=00:01:00.83 bitrate=N/A speed=60.8x elapsed=0:00:01.00    
+frame= 2842 fps=1894 q=-0.0 size=N/A time=00:01:34.73 bitrate=N/A speed=63.1x elapsed=0:00:01.50    
+[out#0/null @ 0x5b908c5aac40] video:1192KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame= 2880 fps=1891 q=-0.0 Lsize=N/A time=00:01:36.00 bitrate=N/A speed=  63x elapsed=0:00:01.52    
+bench: utime=13.902s stime=0.652s rtime=1.524s
+bench: maxrss=709036KiB

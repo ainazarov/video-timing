@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+Seminar_1.md
+Seminar_1_results.zip
+REPORT.html
+execution.log
+results/benchmark_1080p.mp4
+results/clips/*/

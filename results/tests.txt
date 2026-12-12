@@ -1,0 +1,8 @@
+test_clip_count_gaps_and_rerun (test_sampling.SamplingTest) ... ok
+test_nearest_and_random (test_sampling.SamplingTest) ... ok
+test_tail_and_invalid_input (test_sampling.SamplingTest) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.579s
+
+OK
