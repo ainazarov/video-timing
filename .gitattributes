@@ -1,6 +1,7 @@
 * text=auto eol=lf
 *.png binary
 *.mp4 binary
+*.zip binary
 # FFmpeg pads progress and per-frame statistics with spaces.
 results/decode_logs/*.txt whitespace=-blank-at-eol
 results/*.log whitespace=-blank-at-eol

@@ -1,5 +1,9 @@
 # Video timing
 
+[Read the report](REPORT.md) · [Download the complete results (16.14 MB)](Seminar_1_results.zip)
+
+The archive includes a standalone HTML report, source code, measurements, and all 180 frames from the three generated clips.
+
 How much does a missing frame change a motion estimate? This experiment generates matching constant and variable frame rate clips, selects frames by presentation timestamp (PTS), and measures motion with OpenCV. It also compares H.264 quality settings, CPU and NVIDIA decoding, and PyTorch loader throughput.
 
 ![Optical flow over time, including the two frames with the largest displacement](results/motion.png)
